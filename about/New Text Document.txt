@@ -1,0 +1,13 @@
+ <style>
+body {
+  background-image: url('backg.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+  color:rgb(255, 255, 255);
+ font-family: "Lucida Console", "Courier New", monospace;
+}
+img {
+  float: left;
+}
+</style> 

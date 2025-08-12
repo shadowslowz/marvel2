@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Marvel Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: url('https://wallpapercave.com/wp/wp2757874.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+    }
+
+    header h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: 60px;
+      color: red;
+      text-shadow: 3px 3px 6px black;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+    }
+
+    .card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      display: block;
+      border-radius: 10px;
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 10px;
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      font-family: 'Anton', sans-serif;
+      text-align: center;
+      font-size: 20px;
+    }
+
+    footer {
+      text-align: center;
+      color: #ccc;
+      font-size: 14px;
+      margin: 50px 0 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MARVEL GALLERY</h1>
+  </header>
+
+  <div class="gallery">
+    <!-- Iron Man -->
+    <div class="card">
+      <img src="ironman.jpg" alt="Iron Man">
+      <div class="caption">Iron Man</div>
+    </div>
+
+    <!-- Spider-Man -->
+    <div class="card">
+      <img src="spiderman.webp" alt="Spider-Man">
+      <div class="caption">Spider-Man</div>
+    </div>
+
+    <!-- Captain America -->
+    <div class="card">
+      <img src="ca.webp" alt="Captain America">
+      <div class="caption">Captain America</div>
+    </div>
+
+    <!-- Black Panther -->
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/9/9f/Black_Panther_OS_Vol_1_2.png" alt="Black Panther">
+      <div class="caption">Black Panther</div>
+    </div>
+
+    <!-- Doctor Strange -->
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/1/18/Benedict_Cumberbatch_as_Doctor_Strange.jpeg" alt="Doctor Strange">
+      <div class="caption">Doctor Strange</div>
+    </div>
+
+    <!-- Scarlet Witch -->
+    <div class="card">
+      <img src="sw.webp" alt="Scarlet Witch">
+      <div class="caption">Scarlet Witch</div>
+    </div>
+
+    <!-- Thor -->
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/3/3c/Chris_Hemsworth_as_Thor.jpg" alt="Thor">
+      <div class="caption">Thor</div>
+    </div>
+
+    <!-- Hulk -->
+    <div class="card">
+      <img src="hulk.webp" alt="Hulk">
+      <div class="caption">Hulk</div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; NAZSH ANNRUE A BENITEZ
+  </footer>
+
+</body>
+</html>
+
+<style>
+body {
+  background-image: url('backg.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+  color:rgb(255, 255, 255);
+ font-family: "Lucida Console", "Courier New", monospace;
+}
+img {
+  float: left;
+}
+</style> 
